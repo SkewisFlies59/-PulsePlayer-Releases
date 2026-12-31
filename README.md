@@ -9,14 +9,14 @@
 <p>
   <img src="https://img.shields.io/badge/macOS-14.0%2B-111214?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14.0+" />
   <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20%E2%80%94%20M4-1B1D22?style=for-the-badge&logo=apple&logoColor=A6F032" alt="Apple Silicon" />
-  <img src="https://img.shields.io/badge/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v2.5.8%20(build%20258)-A6F032?style=for-the-badge&labelColor=111214" alt="Версия v2.5.8" />
+  <img src="https://img.shields.io/badge/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v2.5.9%20(build%20259)-A6F032?style=for-the-badge&labelColor=111214" alt="Версия v2.5.9" />
   <img src="https://img.shields.io/badge/%D0%A6%D0%B5%D0%BD%D0%B0-%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-29CCF5?style=for-the-badge&labelColor=111214" alt="Бесплатно" />
   <img src="https://img.shields.io/badge/Audio-CoreAudio%20%2B%20Accelerate-5E6AD2?style=for-the-badge&labelColor=111214" alt="CoreAudio + Accelerate" />
 </p>
 
 <br />
 
-[![Скачать PulsePlayer by Squirrel v2.5.8](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC%20PULSEPLAYER%20v2.5.8%20(.ZIP)-A6F032?style=for-the-badge&logoColor=111214&labelColor=111214)](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.8/PulsePlayer-by-Squirrel-v2.5.8.zip)
+[![Скачать PulsePlayer by Squirrel v2.5.9](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC%20PULSEPLAYER%20v2.5.9%20(.ZIP)-A6F032?style=for-the-badge&logoColor=111214&labelColor=111214)](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.9/PulsePlayer-by-Squirrel-v2.5.9.zip)
 
 <p>
   <a href="#установка-и-первый-запуск">Установка</a> •
@@ -40,7 +40,7 @@
 - **Удобство больших коллекций** — мгновенный фоновый импорт, поиск по всем плейлистам за миллисекунды, SQLite-база с автоматическими резервными копиями и возобновление позиции воспроизведения.
 
 > [!NOTE]
-> В актуальной версии **v2.5.8** абсолютно все функции приложения полностью бесплатны и открыты без ограничений.
+> В актуальной версии **v2.5.9** абсолютно все функции приложения полностью бесплатны и открыты без ограничений.
 
 ---
 
@@ -225,7 +225,7 @@
 
 ### Пошаговая установка
 
-1. **Скачайте архив** актуальной версии: [PulsePlayer-by-Squirrel-v2.5.8.zip](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.8/PulsePlayer-by-Squirrel-v2.5.8.zip)
+1. **Скачайте архив** актуальной версии: [PulsePlayer-by-Squirrel-v2.5.9.zip](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.9/PulsePlayer-by-Squirrel-v2.5.9.zip)
 2. **Распакуйте `.zip`** и перетащите **PulsePlayer by Squirrel.app** в папку **Программы (`/Applications`)**.
 3. **Первый запуск (macOS Gatekeeper):** поскольку приложение распространяется напрямую без платной нотаризации Apple, при первом открытии macOS может показать предупреждение безопасности. Разрешите запуск одним из двух способов:
    - **Через Системные настройки:** откройте *Системные настройки → Конфиденциальность и безопасность* и нажмите **«Всё равно открыть»**.
@@ -234,7 +234,7 @@
      xattr -cr "/Applications/PulsePlayer by Squirrel.app"
      ```
 
-### Безопасные автообновления и контрольная сумма `v2.5.8`
+### Безопасные автообновления и контрольная сумма `v2.5.9`
 
 После установки **PulsePlayer** тихо проверяет наличие новых версий один раз при запуске (с коротким таймаутом и без ошибок при работе офлайн). При обновлении приложение:
 - проверяет контрольную сумму **SHA-256** и целостность цифровой подписи загруженного архива;
@@ -245,15 +245,15 @@
 
 | Параметр релиза | Значение |
 | :--- | :--- |
-| **Версия** | `v2.5.8` (сборка `258`) |
+| **Версия** | `v2.5.9` (сборка `259`) |
 | **Дата релиза** | `2026-12-31` |
-| **Архив** | [PulsePlayer-by-Squirrel-v2.5.8.zip](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.8/PulsePlayer-by-Squirrel-v2.5.8.zip) |
-| **SHA-256** | `afc9c9261bd1779b4617f4fd6da017b000b8a4ed5f7a15085edc3da752517713` |
+| **Архив** | [PulsePlayer-by-Squirrel-v2.5.9.zip](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.9/PulsePlayer-by-Squirrel-v2.5.9.zip) |
+| **SHA-256** | `9d99a1178db8f7eba078fad5de1f6d6a7394b13d305f9e02579ab4a7dfac2b6c` |
 
 Проверка целостности скачанного архива в Терминале:
 
 ```bash
-shasum -a 256 PulsePlayer-by-Squirrel-v2.5.8.zip
+shasum -a 256 PulsePlayer-by-Squirrel-v2.5.9.zip
 ```
 
 ---
@@ -261,10 +261,11 @@ shasum -a 256 PulsePlayer-by-Squirrel-v2.5.8.zip
 ## История обновлений и горячие клавиши
 
 <details>
-<summary><strong>📋 История последних обновлений (v2.5.0 → v2.5.8)</strong></summary>
+<summary><strong>📋 История последних обновлений (v2.5.0 → v2.5.9)</strong></summary>
 
 <br />
 
+- **`v2.5.9` (build 259)** — Полная переработка нативного DSP-анализа треков: суб-миллисекундное определение **BPM** (`k = 1..16` долей + студийная фазовая проверка), прямая студийная бит-сетка без джиттера, точная **1-я сильная доля**, бас-устойчивое распознавание **Припева** (центрированная 12-биновая хрома + Mid-Side), новый детектор кульминации **«Драйв»**, а также главный переключатель автоанализа и автозаполнения BPM в Настройках (вкл. по умолчанию, можно выключить в любой момент) и фикс стабильности SQLite `deinit`.
 - **`v2.5.8` (build 258)** — Обновлённый **Spotlight-поиск (`⌘⇧F`)** (исправлен ввод текста, треки на первом месте с чипсами плейлистов, подсветкой коротких отбивок `< 45 с`, запуском в 1 клик, нормализацией `ё ↔ е` и отключаемой сортировкой по числу воспроизведений), **ровный Auto-Loop** по реальному BPM трека (вместо отката на 120 BPM) с окном привязки `75 мс`, а также **скрытие вручную добавленных плейлистов** и сворачивание разделов боковой панели.
 - **`v2.5.7` (build 257)** — Автоматическая проверка и безопасная установка обновлений с проверкой **SHA-256**, верификацией подписи, защитой активного воспроизведения в зале и автоматическим откатом при сбое.
 - **`v2.5.6` (build 256)** — Переход на единую рабочую директорию данных `PulseDeckPlayerS` с бесшовной автоматической миграцией всей медиатеки, истории прослушиваний, плейлистов, меток и кэшей.

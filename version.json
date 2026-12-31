@@ -1,15 +1,15 @@
 {
-  "version": "2.5.8",
-  "build": 258,
+  "version": "2.5.9",
+  "build": 259,
   "releasedAt": "2026-12-31",
   "minimumMacOS": "14.0",
-  "downloadURL": "https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.8/PulsePlayer-by-Squirrel-v2.5.8.zip",
-  "sha256": "afc9c9261bd1779b4617f4fd6da017b000b8a4ed5f7a15085edc3da752517713",
+  "downloadURL": "https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.9/PulsePlayer-by-Squirrel-v2.5.9.zip",
+  "sha256": "9d99a1178db8f7eba078fad5de1f6d6a7394b13d305f9e02579ab4a7dfac2b6c",
   "releaseNotes": [
-    "Spotlight-поиск (⌘⇧F): исправлен ввод и сброс старого запроса, треки теперь на первом месте с чипсами плейлистов, папкой, подсветкой коротких отбивок (< 45 с), 1-клик запуском, нормализацией ё↔е и отключаемой сортировкой по прослушиваниям",
-    "Ровный Auto-Loop (L / 1..32): реальный BPM трека (анализ + тег) вместо отката на 120 BPM, расширенное окно привязки 75 мс и новая петля на текущей позиции при повторном L",
-    "Скрытие вручную добавленных плейлистов (кнопка 👁, ПКМ на плейлисте/папке, Настройки) и сворачивание разделов боковой панели с сохранением в SQLite"
+    "Переработан DSP-анализ треков: суб-миллисекундный BPM (12/12 точно Δ=0.0 BPM), студийная прямая сетка без джиттера, точная 1-я сильная доля, бас-устойчивый Припев, Дроп и новый детектор «Драйв»",
+    "В Настройки добавлен главный тумблер автоматического анализа трека (волна, BPM, сетка, структура) — включён по умолчанию с возможностью выключить в любой момент",
+    "Устранён скрытый баг SQLite deinit для максимальной стабильности"
   ],
-  "releasePageURL": "https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/tag/v2.5.8",
+  "releasePageURL": "https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/tag/v2.5.9",
   "isMandatory": false
 }
