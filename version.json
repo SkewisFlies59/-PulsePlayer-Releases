@@ -1,0 +1,15 @@
+{
+  "version": "2.5.7",
+  "build": 257,
+  "releasedAt": "2026-12-31",
+  "minimumMacOS": "14.0",
+  "downloadURL": "https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.7/PulsePlayer-by-Squirrel-v2.5.7.zip",
+  "sha256": "51ec3d596656d32126e8bece1741f652af1d3f1aa738c0e7ab05fad4f6af4871",
+  "releaseNotes": [
+    "PulsePlayer by Squirrel v2.5.7 (сборка 257)",
+    "Автоматическая проверка и безопасная установка обновлений (SHA-256)",
+    "10 новых минималистичных тем оформления, глобальный поиск (⌘⇧F) и улучшенные автометки"
+  ],
+  "releasePageURL": "https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/tag/v2.5.7",
+  "isMandatory": false
+}
