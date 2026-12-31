@@ -1,15 +1,15 @@
 {
-  "version": "2.5.9",
-  "build": 259,
+  "version": "2.5.10",
+  "build": 260,
   "releasedAt": "2026-12-31",
   "minimumMacOS": "14.0",
-  "downloadURL": "https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.9/PulsePlayer-by-Squirrel-v2.5.9.zip",
-  "sha256": "9d99a1178db8f7eba078fad5de1f6d6a7394b13d305f9e02579ab4a7dfac2b6c",
+  "downloadURL": "https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.10/PulsePlayer-by-Squirrel-v2.5.10.zip",
+  "sha256": "3d2f7aa8b517b72c4032df5b95090b6f8b723979aefb066cf1535f41189d6540",
   "releaseNotes": [
-    "Переработан DSP-анализ треков: суб-миллисекундный BPM (12/12 точно Δ=0.0 BPM), студийная прямая сетка без джиттера, точная 1-я сильная доля, бас-устойчивый Припев, Дроп и новый детектор «Драйв»",
-    "В Настройки добавлен главный тумблер автоматического анализа трека (волна, BPM, сетка, структура) — включён по умолчанию с возможностью выключить в любой момент",
-    "Устранён скрытый баг SQLite deinit для максимальной стабильности"
+    "Нативный AppKit-движок глобального поиска (⌘⇧F): полностью устранён баг с «зависшей» предыдущей выдачей, мгновенный фокус и живая перерисовка на каждую букву",
+    "Пошаговое сужение кандидатов и UTF-8 поиск (NFC + ё ↔ е) в глобальном поиске: < 1 мс на каждую следующую букву, корректный поиск по macOS-именам файлов (й/ё) и приоритет совпадений по началу слова",
+    "Возвращена мгновенная скорость поиска в обычных активных плейлистах (⌘F): убран лишний пересчёт дубликатов и debounce при наборе (~1.3 мс на букву на 3 500+ треках), добавлена защита горячих клавиш от автоповтора"
   ],
-  "releasePageURL": "https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/tag/v2.5.9",
+  "releasePageURL": "https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/tag/v2.5.10",
   "isMandatory": false
 }

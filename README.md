@@ -9,14 +9,14 @@
 <p>
   <img src="https://img.shields.io/badge/macOS-14.0%2B-111214?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14.0+" />
   <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20%E2%80%94%20M4-1B1D22?style=for-the-badge&logo=apple&logoColor=A6F032" alt="Apple Silicon" />
-  <img src="https://img.shields.io/badge/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v2.5.9%20(build%20259)-A6F032?style=for-the-badge&labelColor=111214" alt="Версия v2.5.9" />
+  <img src="https://img.shields.io/badge/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v2.5.10%20(build%20260)-A6F032?style=for-the-badge&labelColor=111214" alt="Версия v2.5.10" />
   <img src="https://img.shields.io/badge/%D0%A6%D0%B5%D0%BD%D0%B0-%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-29CCF5?style=for-the-badge&labelColor=111214" alt="Бесплатно" />
   <img src="https://img.shields.io/badge/Audio-CoreAudio%20%2B%20Accelerate-5E6AD2?style=for-the-badge&labelColor=111214" alt="CoreAudio + Accelerate" />
 </p>
 
 <br />
 
-[![Скачать PulsePlayer by Squirrel v2.5.9](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC%20PULSEPLAYER%20v2.5.9%20(.ZIP)-A6F032?style=for-the-badge&logoColor=111214&labelColor=111214)](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.9/PulsePlayer-by-Squirrel-v2.5.9.zip)
+[![Скачать PulsePlayer by Squirrel v2.5.10](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC%20PULSEPLAYER%20v2.5.10%20(.ZIP)-A6F032?style=for-the-badge&logoColor=111214&labelColor=111214)](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.10/PulsePlayer-by-Squirrel-v2.5.10.zip)
 
 <p>
   <a href="#установка-и-первый-запуск">Установка</a> •
@@ -40,7 +40,7 @@
 - **Удобство больших коллекций** — мгновенный фоновый импорт, поиск по всем плейлистам за миллисекунды, SQLite-база с автоматическими резервными копиями и возобновление позиции воспроизведения.
 
 > [!NOTE]
-> В актуальной версии **v2.5.9** абсолютно все функции приложения полностью бесплатны и открыты без ограничений.
+> В актуальной версии **v2.5.10** абсолютно все функции приложения полностью бесплатны и открыты без ограничений.
 
 ---
 
@@ -225,7 +225,7 @@
 
 ### Пошаговая установка
 
-1. **Скачайте архив** актуальной версии: [PulsePlayer-by-Squirrel-v2.5.9.zip](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.9/PulsePlayer-by-Squirrel-v2.5.9.zip)
+1. **Скачайте архив** актуальной версии: [PulsePlayer-by-Squirrel-v2.5.10.zip](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.10/PulsePlayer-by-Squirrel-v2.5.10.zip)
 2. **Распакуйте `.zip`** и перетащите **PulsePlayer by Squirrel.app** в папку **Программы (`/Applications`)**.
 3. **Первый запуск (macOS Gatekeeper):** поскольку приложение распространяется напрямую без платной нотаризации Apple, при первом открытии macOS может показать предупреждение безопасности. Разрешите запуск одним из двух способов:
    - **Через Системные настройки:** откройте *Системные настройки → Конфиденциальность и безопасность* и нажмите **«Всё равно открыть»**.
@@ -247,13 +247,13 @@
 | :--- | :--- |
 | **Версия** | `v2.5.9` (сборка `259`) |
 | **Дата релиза** | `2026-12-31` |
-| **Архив** | [PulsePlayer-by-Squirrel-v2.5.9.zip](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.9/PulsePlayer-by-Squirrel-v2.5.9.zip) |
-| **SHA-256** | `9d99a1178db8f7eba078fad5de1f6d6a7394b13d305f9e02579ab4a7dfac2b6c` |
+| **Архив** | [PulsePlayer-by-Squirrel-v2.5.10.zip](https://github.com/SkewisFlies59/-PulsePlayer-Releases/releases/download/v2.5.10/PulsePlayer-by-Squirrel-v2.5.10.zip) |
+| **SHA-256** | `3d2f7aa8b517b72c4032df5b95090b6f8b723979aefb066cf1535f41189d6540` |
 
 Проверка целостности скачанного архива в Терминале:
 
 ```bash
-shasum -a 256 PulsePlayer-by-Squirrel-v2.5.9.zip
+shasum -a 256 PulsePlayer-by-Squirrel-v2.5.10.zip
 ```
 
 ---
@@ -261,10 +261,11 @@ shasum -a 256 PulsePlayer-by-Squirrel-v2.5.9.zip
 ## История обновлений и горячие клавиши
 
 <details>
-<summary><strong>📋 История последних обновлений (v2.5.0 → v2.5.9)</strong></summary>
+<summary><strong>📋 История последних обновлений (v2.5.0 → v2.5.10)</strong></summary>
 
 <br />
 
+- **`v2.5.10` (build 260)** — **Нативный AppKit-движок глобального поиска (`⌘⇧F`)** без зависших/предыдущих строк, с мгновенным фокусом, пошаговым сужением выдачи (`< 1 мс` на букву), поддержкой `NFC + ё ↔ е` для macOS-файлов и приоритетом совпадений по началу слова; возвращена **мгновенная скорость поиска в обычных плейлистах (`⌘F`)** (убран лишний пересчёт дубликатов и debounce, `~1.3 мс` на букву) + защита горячих клавиш от автоповтора.
 - **`v2.5.9` (build 259)** — Полная переработка нативного DSP-анализа треков: суб-миллисекундное определение **BPM** (`k = 1..16` долей + студийная фазовая проверка), прямая студийная бит-сетка без джиттера, точная **1-я сильная доля**, бас-устойчивое распознавание **Припева** (центрированная 12-биновая хрома + Mid-Side), новый детектор кульминации **«Драйв»**, а также главный переключатель автоанализа и автозаполнения BPM в Настройках (вкл. по умолчанию, можно выключить в любой момент) и фикс стабильности SQLite `deinit`.
 - **`v2.5.8` (build 258)** — Обновлённый **Spotlight-поиск (`⌘⇧F`)** (исправлен ввод текста, треки на первом месте с чипсами плейлистов, подсветкой коротких отбивок `< 45 с`, запуском в 1 клик, нормализацией `ё ↔ е` и отключаемой сортировкой по числу воспроизведений), **ровный Auto-Loop** по реальному BPM трека (вместо отката на 120 BPM) с окном привязки `75 мс`, а также **скрытие вручную добавленных плейлистов** и сворачивание разделов боковой панели.
 - **`v2.5.7` (build 257)** — Автоматическая проверка и безопасная установка обновлений с проверкой **SHA-256**, верификацией подписи, защитой активного воспроизведения в зале и автоматическим откатом при сбое.
